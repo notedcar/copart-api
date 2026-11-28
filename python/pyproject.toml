@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notedcar-copart-api"
+version = "0.1.0"
+description = "Copart API and IAAI API client: live lots, photos, current bids and sale history with final bids, through the NotedCar catalogue API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["copart", "copart api", "iaai", "iaai api", "car auction api", "salvage auction", "sale history", "notedcar"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://notedcar.com/en/copart-api"
+Documentation = "https://notedcar.com/api/docs/copart-api-integration"
+Repository = "https://github.com/notedcar/copart-api"
+Issues = "https://github.com/notedcar/copart-api/issues"
+
+[tool.setuptools]
+packages = ["notedcar_copart_api"]

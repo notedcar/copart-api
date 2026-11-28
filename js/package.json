@@ -1,0 +1,17 @@
+{
+  "name": "notedcar-copart-api",
+  "version": "0.1.0",
+  "description": "Copart API and IAAI API client: live lots, photos, current bids and sale history with final bids, through the NotedCar catalogue API.",
+  "keywords": ["copart", "copart api", "iaai", "iaai api", "car auction api", "salvage auction", "sale history", "notedcar"],
+  "homepage": "https://notedcar.com/en/copart-api",
+  "repository": { "type": "git", "url": "git+https://github.com/notedcar/copart-api.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/notedcar/copart-api/issues" },
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
